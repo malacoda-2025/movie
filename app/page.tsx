@@ -86,7 +86,7 @@ export default function Home() {
                             {/* Placeholder for official poster */}
                             <div className="aspect-[2/3] bg-gray-800 rounded-lg flex items-center justify-center"
                                  style={{
-                                     backgroundImage: `url("poster/webposter.png")`,
+                                     backgroundImage: `url("poster/webposter.webp")`,
                                      backgroundSize: 'cover',
                                      backgroundPosition: 'center'
                                  }}>{/*
