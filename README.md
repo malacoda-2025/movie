@@ -3,7 +3,7 @@ make changes in branch main
 then commit
 then:
 npm run build
-checkout gh-pages
+git checkout gh-pages
 cp -R out/* ./
 add all new files
 git commit && git push
