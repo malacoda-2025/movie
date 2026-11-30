@@ -8,7 +8,7 @@ import MoviePopup from './MoviePopup';
 
 export default function Home() {
     const [isOpen, setIsOpen] = useState(false);
-    let [state, setState] = useState("masthead/masthead4.png");
+    let [state, setState] = useState("masthead/masthead4.webp");
     return (
         <div className="min-h-screen bg-black text-white">
             {/* Navigation */}
